@@ -55,5 +55,3 @@ No corpo da requisição é necessário enviar os dados
 ```
 
 Os padrões de regex da senha podem ser observado no DTO CreateUser.
-
-
